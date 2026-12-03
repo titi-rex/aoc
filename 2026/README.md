@@ -1,3 +1,7 @@
 # 2026
 
-https://adventofcode.com/2026/day/1/answer
+Objectif pour cette année:
+- language: zsh
+- pas d'IA
+
+https://adventofcode.com/2026/
